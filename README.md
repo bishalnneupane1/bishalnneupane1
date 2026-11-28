@@ -48,29 +48,33 @@
 - **Crop modelling:** completed DSSAT v4.8.5 training (CROPGRO and CERES) with NAXA Nepal.
 
 <details>
-<summary><b>📚 Publications (2026). Click to expand</b></summary>
+<summary><b>📚 Publications (2026): 12 peer-reviewed articles. Click to expand</b></summary>
 
 <br>
 
 **First author**
-- **Neupane B.** et al. Influence of NAA and GA₃ on growth, flowering and yield of okra at Katahari, Morang. *TURJAF* 14(11): 3317–3323. [link](https://agrifoodscience.com/index.php/TURJAF/article/view/8965)
-- **Neupane B.**, Pandey B., Bhurtel P. Growth regulators, fruit retention and TSS in mango (Bombay) in Nawalpur, Sarlahi. *Integrated Urban Food Systems*: 67–75. [link](https://pandp.com.my/journal/iufs/2026/09/18/effect-of-different-concentrations-of-growth-regulators-on-fruit-retention-and-total-soluble-solids-in-mango-bombay-var-in-nawalpur-sarlahi/)
-- **Neupane B.** et al. Agricultural mechanization status and adoption constraints in maize farming in a hill municipality of Nepal. *Tropical Agrobiodiversity* 7(2): 83–90. [link](https://trab.org.my/trab-02-2026-83-90/)
-- **Neupane B.** et al. Rice mechanization in Nepal: status, challenges and pathways. A review. *Tropical Agrobiodiversity* 7(1): 61–68. [link](https://trab.org.my/trab-01-2026-61-68/)
+
+1. **Neupane, B.**, Upadhyaya, S., Chapagain, S., & Mishra, S. [Influence of Naphthaleneacetic Acid and Gibberellic Acid on Growth, Flowering, and Yield Performance of Okra (*Abelmoschus esculentus*) at Katahari, Morang, Nepal](https://agrifoodscience.com/index.php/TURJAF/article/view/8965). *Turkish Journal of Agriculture – Food Science and Technology*, 14(11), 3317–3323. DOI: `10.24925/turjaf.v14i11.3317-3323.8965`
+2. **Neupane, B.**, Pandey, B., & Bhurtel, P. [Effect of Different Concentrations of Growth Regulators on Fruit Retention and Total Soluble Solids in Mango (Bombay Var.) in Nawalpur, Sarlahi](https://pandp.com.my/journal/iufs/2026/09/18/effect-of-different-concentrations-of-growth-regulators-on-fruit-retention-and-total-soluble-solids-in-mango-bombay-var-in-nawalpur-sarlahi/). *Integrated Urban Food Systems*, 67–75. DOI: `10.26480/iufs.01.2026.67.75`
+3. **Neupane, B.**, Upadhyaya, S., Chapagain, S., & Chemjong, A. [Agricultural Mechanization Status and Adoption Constraints in Maize Farming: Evidence from a Hill Municipality of Nepal](https://trab.org.my/trab-02-2026-83-90/). *Tropical Agrobiodiversity*, 7(2), 83–90. DOI: `10.26480/trab.02.2026.83.90`
+4. **Neupane, B.**, Chemjong, A., Upadhyaya, S., Chapagain, S., & Rai, I. [Rice Mechanization in Nepal: Status, Challenges, and Pathways Toward Sustainable Agricultural Transformation — A Review](https://trab.org.my/trab-01-2026-61-68/). *Tropical Agrobiodiversity*, 7(1), 61–68. DOI: `10.26480/trab.01.2026.61.68`
 
 **Co-author and corresponding author**
-- Grafting success of Persian walnut under different covering materials, Rukum West. *TRAB* 7(2): 144–150
-- Organic vs. inorganic fertilizer amendments on spring rice in Eastern Terai. *TURJAF* 14(11): 3340–3348
-- Plant growth regulators on okra cv. Parbati in Sunsari. *Tropical Agroecosystems* 7(2): 59–64
-- Evaluation of rice genotypes in Eastern Terai. *i TECH MAG* 8: 77–83
-- Mulching materials, insect pests and lettuce yield in Lalitpur. *TRAB* 7(2): 128–134
-- Farmers' perception of fall armyworm on maize in Chitwan. *TRAB* 7(2): 121–127
-- Sowing time and variety choice for spring rice in Rautahat. *TRAB* 7(2): 113–120
-- Chandani vs. Raja cucumber varieties in Morang. *Big Data in Agriculture* 8(2): 89–95
 
-*In press:* organic vs. inorganic fertilization of summer squash in the mid-hills of Nepal (*TURJAF*)
+5. Sadaula, B., & **Neupane, B.** [Grafting Success of Persian Walnut (*Juglans regia* L.) as Affected by Different Covering Materials in Rukum West, Nepal](https://trab.org.my/trab-02-2026-144-150/). *Tropical Agrobiodiversity*, 7(2), 144–150. DOI: `10.26480/trab.02.2026.144.150`
+6. Thakur, L., **Neupane, B.**, Chaudhary, M., & Katuwal, L. [Comparative Effects of Organic and Inorganic Fertilizer Amendments on Growth and Yield of Spring Rice (*Oryza sativa* L.) in Eastern Terai, Nepal](https://agrifoodscience.com/index.php/TURJAF/article/view/9038). *Turkish Journal of Agriculture – Food Science and Technology*, 14(11), 3340–3348. DOI: `10.24925/turjaf.v14i11.3340-3348.9038`
+7. Gupta, M., & **Neupane, B.** [Effect of Different Plant Growth Regulators on Growth and Yield of Okra (*Abelmoschus esculentus* (L.) Moench) cv. Parbati in Sunsari District, Nepal](https://taec.com.my/taec-02-2026-59-64/). *Tropical Agroecosystems*, 7(2), 59–64. DOI: `10.26480/taec.02.2026.59.64`
+8. Katuwal, L., **Neupane, B.**, Thakur, L., & Chaudhary, M. [Evaluation of Rice (*Oryza sativa* L.) Genotypes for Growth and Yield Attributing Traits in Eastern Terai, Nepal](https://www.itechmag.org/research-article-vol-8-2026-77-83/). *i TECH MAG*, 8, 77–83. DOI: `10.26480/itechmag.08.2026.77.83`
+9. Pokharel, R., **Neupane, B.**, Gyawali, D., & Sapkota, P. [Effect of Mulching Materials on Population Dynamics of Insect Pests and Natural Enemies and on Growth and Yield of Lettuce (*Lactuca sativa* L.) in Lalitpur, Nepal](https://trab.org.my/trab-02-2026-128-134/). *Tropical Agrobiodiversity*, 7(2), 128–134. DOI: `10.26480/trab.02.2026.128.134`
+10. Bhandari, N., **Neupane, B.**, Chapagain, S., Ayer, R., & Dhakal, B. [Farmers' Perception of Fall Armyworm (*Spodoptera frugiperda*) and Its Management Practices on Maize in Chitwan District, Nepal](https://trab.org.my/trab-02-2026-121-127/). *Tropical Agrobiodiversity*, 7(2), 121–127. DOI: `10.26480/trab.02.2026.121.127`
+11. Bhurtel, P., **Neupane, B.**, Pandey, B., & Paudel, S. [Factors Influencing Farmers' Decision on Sowing Time and Variety Selection for Spring Season Rice in Rautahat District, Nepal](https://trab.org.my/trab-02-2026-113-120/). *Tropical Agrobiodiversity*, 7(2), 113–120. DOI: `10.26480/trab.02.2026.113.120`
+12. Roy, A. K., Wasti, D., & **Neupane, B.** [Comparative Analysis of Chandani and Raja Cucumber Varieties in Morang District, Nepal](https://bigdatainagriculture.com/bda-02-2026-89-95/). *Big Data in Agriculture*, 8(2), 89–95. DOI: `10.26480/bda.02.2026.89.95`
 
-➡️ The full list with summaries is on my [publications page](https://www.bishalnneupane.com.np/publications.html).
+**Accepted / in press**
+
+13. Chapagain, S., **Neupane, B.**, Wagle, N., Timilsina, R. H., Bhattarai, P., & Poudel, A. *Organic Versus Inorganic Fertilization of Summer Squash (Cucurbita pepo L.) Under Mid-Hill Conditions of Nepal: Growth, Yield, and Fruit Quality Responses.* *Turkish Journal of Agriculture – Food Science and Technology* (accepted October 2026).
+
+➡️ Plain-language summaries of each paper: [bishalnneupane.com.np/publications](https://www.bishalnneupane.com.np/publications.html)
 
 </details>
 
