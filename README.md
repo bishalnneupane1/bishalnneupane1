@@ -1,168 +1,97 @@
-# 🚀 Bishal Neupane | AI Developer & Data Scientist
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Full-Stack+AI+Developer;Precision+Agriculture+Specialist;Nepal+Stock+Exchange+AI+Expert;Remote+Sensing+%26+GIS+Enthusiast)](https://git.io/typing-svg)
+# Hi, I'm Bishal Neupane 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-stack+%26+AI+developer;Building+local-first+apps+that+respect+privacy;Market+analytics+%C2%B7+Agri-tech+%C2%B7+Flutter;Founder+%40+Pacing+House)](https://git.io/typing-svg)
+
+**Pokhara, Nepal 🏔️** · Full-stack developer working across web, mobile, AI and data
+
+[![Portfolio](https://img.shields.io/badge/bishalnneupane.com.np-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8)](https://www.bishalnneupane.com.np/)
+[![Pacing House](https://img.shields.io/badge/pacinghouse.com-0F172A?style=flat-square&logo=rocket&logoColor=F472B6)](https://pacinghouse.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bishalnneupane)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/bishal_nneupane)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bishalnneupane2@gmail.com)
 
 </div>
 
 ---
 
-## 👋 About Me
+### ⚡ About me
 
-**Full-Stack AI Developer & Data Scientist** from the beautiful city of **Pokhara, Nepal** 🏔️
-
-I specialize in building **AI-powered applications** that solve real-world problems, particularly in **financial markets**, **agriculture**, and **content creation**. My unique blend of **agricultural domain knowledge**, **AI/ML expertise**, and **full-stack development** skills allows me to create innovative solutions that bridge technology and practical applications.
-
----
-
-## 🎯 Current Focus
-
-🔥 **Building AI Applications** with Google Gemini API  
-🤖 **Nepal Stock Exchange (NEPSE) AI Trading Systems**  
-📈 **Automated Trading Signal Generation** for 250+ stocks  
-🌱 **Precision Agriculture** using satellite imagery & remote sensing  
-💼 **LinkedIn Content Generation** with 95%+ viral success prediction  
+- 🛠️ I build **full-stack products** end to end: TypeScript/React on the web, **Flutter** on mobile, Python and Node on the back end.
+- 🔒 I like **local-first** software: apps that run on your device, with no account and no uploads.
+- 📈 I spend a lot of time on **market analytics**, both for NEPSE and for global markets.
+- 🌱 I have a background in **agriculture**, and I use data, R and GIS to work on farm problems.
+- 🚀 I run **[Pacing House](https://pacinghouse.com)**, a small studio for websites, apps and content.
 
 ---
 
-## 🚀 Featured AI Projects
+### 🔭 What I'm building now
 
-### 🔥 [AI-Powered LinkedIn Content Generator](https://github.com/bishalnneupane1/linkedin-content-ai)
-**Full-Stack AI Application** | Python • FastAPI • Google Gemini AI • React
-- **95%+ viral success prediction** for LinkedIn posts
-- SEO-optimized content generation for **7+ industries**
-- Real-time trend analysis and AI image prompt generation
-- Built with FastAPI backend and modern React frontend
+| Project | What it is | Stack |
+|---|---|---|
+| **[PDFCraftly](https://pdfcraftly.com)** | 38 free PDF and image tools. Everything runs in your browser, so files never leave your device | TypeScript · WebAssembly · Static site |
+| **NepseX** | Local-first NEPSE analyzer with charts, a screener, watchlists and broker ("smart money") analytics built from the full floorsheet | Fastify · Prisma · React · TanStack Query |
+| **MarketSphere** | Research workbench for gold, forex, futures and crypto, with a Strategy Lab that backtests on 1-minute history | React 19 · Express · Prisma |
+| **Pacer** | Private video app that runs on your own PC, with AI assistance and no cloud | Python · Local web UI |
+| **LinkedIn Content Master** | Writing studio that drafts posts in your own voice, using your past posts | FastAPI · React · Gemini · OpenRouter |
+| **NutriTrack** | Offline-first tracker for nutrition, water, weight and meal plans | Flutter · Drift (SQLite) |
 
-### 📊 [NEPSE AI Trading Platform](https://github.com/bishalnneupane1/nepse-ai-platform)
-**Advanced AI Trading System** | Python • Flask • Google Gemini AI • WebSockets
-- **240+ stocks** intelligent analysis and recommendations
-- Real-time **WebSocket price alerts** and portfolio management
-- **Google Gemini AI** integration for market sentiment analysis
-- Advanced backtesting engine with **4 distinct trading strategies**
-
-### ⚡ [Automated NEPSE Trading Signals](https://github.com/bishalnneupane1/nepse-auto-signals)
-**Smart Trading Automation** | Google Apps Script • Advanced Technical Analysis
-- **250+ NEPSE stocks** automated daily analysis
-- Multi-factor scoring with **RSI, MACD, Bollinger Bands**
-- Automated email distribution of buy/sell signals
-- Real-time market data processing and trend detection
-
-### 🌾 [Precision Agriculture Analysis](https://github.com/bishalnneupane1/precision-agriculture-nepal)
-**Satellite Imagery & ML** | Python • Google Earth Engine • K-Means Clustering
-- **500+ hectares** agricultural land analysis in Kaski, Nepal
-- **85% accuracy** land-cover classification using Sentinel-2 imagery
-- **5 vegetation indices** (NDVI, NDWI, SAVI, GCI, PSRI) calculation
-- Sustainable farming optimization for **200+ farm plots**
-
-### 🌐 [GAVS Organizational Website](https://github.com/bishalnneupane1/gavs-website)
-**Full-Stack Web Development** | Django • Bootstrap 5 • Custom CMS
-- Complete **Content Management System** for NGO operations
-- Dynamic blog, event calendar, photo gallery modules
-- **Mobile-first responsive design** with modern UI/UX
-- Admin dashboard with comprehensive content control
+<sub>Most of these repos are private. Ask me if you'd like a demo.</sub>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+### 🧰 Tech stack
 
-### 🤖 AI & Machine Learning
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### 🌐 Full-Stack Development
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Frontend & mobile**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-### 🗄️ Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
+**Backend & data**<br>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### 🛰️ Geospatial & Remote Sensing
-![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=for-the-badge&logo=qgis&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-
-### 📊 Data Visualization
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
-
----
-
-## 📈 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=bishalnneupane1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishalnneupane1&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bishalnneupane1&theme=tokyonight" alt="GitHub Streak Stats"/>
-</div>
+**AI & tooling**<br>
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&logo=google&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 🏆 Key Achievements
-
-- 🎯 **95%+ Viral Success Rate** for AI-generated LinkedIn content
-- 📊 **250+ NEPSE Stocks** automated daily analysis and signal generation
-- 🌍 **500+ Hectares** precision agriculture analysis using satellite imagery
-- 🤖 **240+ Stocks** AI-powered trading platform with real-time analysis
-- 🎓 **BSc Agriculture Student** with focus on data-driven farming solutions
-- 🗺️ **5+ Vegetation Indices** implementation for crop health monitoring
-
----
-
-## 🌐 Connect With Me
+### 📊 GitHub stats
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://www.bishalnneupane.com.np/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bishalnneupane)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/bishal_nneupane)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/bishal.nneupane)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/bishal_nneupane)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bishalnneupane2@gmail.com)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bishalnneupane1&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishalnneupane1&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=bishalnneupane1&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
 </div>
 
 ---
 
-## 📚 Continuous Learning
-
-Currently mastering:
-- **Advanced AI/ML** with Google Gemini and OpenAI APIs
-- **React.js & Modern Frontend** development
-- **Advanced Trading Algorithms** and quantitative finance
-- **Scalable WebSocket Applications** for real-time data
-- **Cloud-Native Architecture** and deployment strategies
-
----
-
-## 💡 Fun Facts
-
-- 🏔️ Based in the stunning city of **Pokhara, Nepal** - gateway to the Himalayas
-- 🌱 Bridging **traditional agriculture** with **cutting-edge AI technology**
-- 📈 Built trading systems analyzing **Nepal's entire stock market**
-- 🛰️ Can analyze **thousands of hectares** of farmland from space in minutes
-- 🚀 Always excited about the intersection of **AI**, **finance**, and **agriculture**
-
----
-
 <div align="center">
 
-**"Transforming Nepal's agriculture and financial markets through AI and data science"** 🚀
-
-[![](https://visitcount.itsvg.in/api?id=bishalnneupane1&icon=0&color=0)](https://visitcount.itsvg.in)
+<sub>Building useful things from Pokhara 🇳🇵 · Open to freelance work and collaborations</sub>
 
 </div>
